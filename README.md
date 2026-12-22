@@ -2,6 +2,10 @@
 
 A single-file Pygame endless runner used for a debugging and feature-extension lab. The game provides a readable example of a frame-based game loop, jump physics, obstacle spawning, and collision handling.
 
+[![The runner clears the first obstacle with a score of 52 in a captured game frame.](docs/preview.png)](docs/preview.png)
+
+[Play locally](#run-locally) and press **Space**, **Up** or **W** to jump.
+
 **Stack:** Python · Pygame
 
 ## Run locally
